@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Nordform Studio</title>
+  <meta name="description" content="Projekt anfragen bei Nordform Studio — wir melden uns innerhalb von 24 Stunden.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .promise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    @media (max-width: 768px) { .promise-grid { grid-template-columns: 1fr; gap: 16px; } }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================ NAVIGATION -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo">
+    <img src="../webdesign/Logo%20aktuell.png" class="nav-logo-img" alt="Nordform Studio">
+  </a>
+  <div class="nav-links">
+    <a href="index.html"                   class="nav-link">Home</a>
+    <a href="ueber-uns.html"               class="nav-link">Über uns</a>
+    <a href="leistungen.html"              class="nav-link">Angebote</a>
+    <a href="portfolio.html"               class="nav-link">Vorzeigeprojekte</a>
+    <a href="index.html#kundenbewertungen" class="nav-link">Kundenbewertungen</a>
+    <a href="kontakt.html"                 class="nav-cta">Projekt anfragen</a>
+  </div>
+  <button class="nav-hamburger" aria-label="Menü öffnen">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<nav class="nav-mobile">
+  <a href="index.html"                   class="nav-mobile-link">Home</a>
+  <a href="ueber-uns.html"               class="nav-mobile-link">Über uns</a>
+  <a href="leistungen.html"              class="nav-mobile-link">Angebote</a>
+  <a href="portfolio.html"               class="nav-mobile-link">Vorzeigeprojekte</a>
+  <a href="index.html#kundenbewertungen" class="nav-mobile-link">Kundenbewertungen</a>
+  <a href="kontakt.html"                 class="nav-mobile-link">Projekt anfragen</a>
+</nav>
+
+<!-- ============================================================ PAGE HEADER -->
+<header class="page-header">
+  <div class="container">
+    <span class="label">Los geht's</span>
+    <h1 class="page-header-title fade-up">Projekt starten.</h1>
+    <p class="page-header-sub fade-up d1">
+      Wir melden uns innerhalb von 24 Stunden — versprochen. Kein Formular-Labyrinth, kein Warten in der Warteschleife. Direkt zu den Menschen, die eure Website bauen.
+    </p>
+  </div>
+</header>
+
+<!-- ============================================================ CONTACT LAYOUT -->
+<section>
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div>
+        <form class="contact-form contact-form-el" novalidate>
+          <h2 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 32px; color: var(--navy);">Anfrage senden</h2>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="name">Name *</label>
+              <input class="form-input" type="text" id="name" name="name" placeholder="Euer Name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">E-Mail *</label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="eure@email.at" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="telefon">Telefon</label>
+            <input class="form-input" type="tel" id="telefon" name="telefon" placeholder="+43 …">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="unternehmensart">Unternehmensart</label>
+            <select class="form-select" id="unternehmensart" name="unternehmensart">
+              <option value="" disabled selected>Bitte wählen…</option>
+              <option value="lokal">Lokaler Betrieb</option>
+              <option value="startup">Startup</option>
+              <option value="selbst">Selbstständig</option>
+              <option value="gastro">Gastronomie</option>
+              <option value="sonstiges">Sonstiges</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="stil">Gewünschter Website-Stil</label>
+            <select class="form-select" id="stil" name="stil">
+              <option value="" disabled selected>Bitte wählen…</option>
+              <option value="modern">Modern &amp; Minimalistisch</option>
+              <option value="dunkel">Dunkel &amp; Mutig</option>
+              <option value="hell">Hell &amp; Clean</option>
+              <option value="kreativ">Kreativ &amp; Bunt</option>
+              <option value="offen">Noch keine Vorstellung</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="anmerkungen">Anmerkungen &amp; Wünsche</label>
+            <textarea
+              class="form-textarea"
+              id="anmerkungen"
+              name="anmerkungen"
+              placeholder="Beschreib dein Projekt, deine Wünsche oder stell uns einfach eine Frage…"
+            ></textarea>
+          </div>
+
+          <div class="form-check-group">
+            <input class="form-check" type="checkbox" id="foto" name="foto">
+            <label class="form-check-label" for="foto">Ich interessiere mich für ein Content-Fotoshooting</label>
+          </div>
+
+          <div class="form-check-group" style="margin-bottom: 32px;">
+            <input class="form-check" type="checkbox" id="test" name="test">
+            <label class="form-check-label" for="test">Ich möchte zuerst ein Testprojekt einsehen</label>
+          </div>
+
+          <button type="submit" class="form-submit">
+            Anfrage senden →
+          </button>
+        </form>
+
+        <div class="form-success">
+          <div class="success-check">✓</div>
+          <h3>Anfrage erhalten!</h3>
+          <p>Wir melden uns innerhalb von 24 Stunden. Bis bald.</p>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="contact-sidebar">
+
+        <!-- Janis -->
+        <div class="contact-card fade-up d1">
+          <p class="cc-name">Janis Hug</p>
+          <p class="cc-role">Webdesign &amp; Entrepreneurship</p>
+          <div class="cc-detail">
+            <span class="cc-detail-icon">📞</span>
+            <a href="tel:+4367761666466">+43 677 61666466</a>
+          </div>
+        </div>
+
+        <!-- Sebastian -->
+        <div class="contact-card fade-up d2">
+          <p class="cc-name">Sebastian Mori</p>
+          <p class="cc-role">KI-Entwicklung &amp; Wirtschaft</p>
+          <div class="cc-detail">
+            <span class="cc-detail-icon">📞</span>
+            <a href="tel:+436641811311">+43 664 1811311</a>
+          </div>
+        </div>
+
+        <!-- Paul -->
+        <div class="contact-card fade-up d3">
+          <p class="cc-name">Paul Pöcheim Renner</p>
+          <p class="cc-role">Webdesign &amp; Investment-Hintergrund</p>
+          <div class="cc-detail">
+            <span class="cc-detail-icon">📞</span>
+            <a href="tel:+4366488129442">+43 664 88129442</a>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-extra fade-up d4">
+          <p class="contact-extra-label">Studio E-Mail</p>
+          <a href="mailto:nordformstudio@austria.at" class="contact-email-link">
+            nordformstudio@austria.at
+          </a>
+        </div>
+
+        <!-- Social -->
+        <div class="contact-extra fade-up">
+          <p class="contact-extra-label">Social Media</p>
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Note -->
+        <div class="contact-note fade-up">
+          <p><span class="lime">🌍</span> Englischsprachige Projekte auf Anfrage möglich.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ PROMISE SECTION -->
+<section style="background: var(--bg-2); padding: 80px 0;">
+  <div class="container">
+    <div class="promise-grid">
+      <div class="fade-up d1" style="text-align: center; padding: 40px 28px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 2px 16px rgba(13,27,75,0.07);">
+        <div style="font-size: 2rem; margin-bottom: 16px;">⏱️</div>
+        <h3 style="font-family: var(--f-head); font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: var(--navy);">24h Reaktionszeit</h3>
+        <p style="font-size: 0.85rem; color: var(--gray-light); line-height: 1.6;">Wir antworten schnell — garantiert.</p>
+      </div>
+      <div class="fade-up d2" style="text-align: center; padding: 40px 28px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 2px 16px rgba(13,27,75,0.07);">
+        <div style="font-size: 2rem; margin-bottom: 16px;">💬</div>
+        <h3 style="font-family: var(--f-head); font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: var(--navy);">Kein Vertrieb</h3>
+        <p style="font-size: 0.85rem; color: var(--gray-light); line-height: 1.6;">Ihr sprecht direkt mit den Entwicklern. Immer.</p>
+      </div>
+      <div class="fade-up d3" style="text-align: center; padding: 40px 28px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 2px 16px rgba(13,27,75,0.07);">
+        <div style="font-size: 2rem; margin-bottom: 16px;">🤝</div>
+        <h3 style="font-family: var(--f-head); font-size: 1rem; font-weight: 700; margin-bottom: 8px; color: var(--navy);">Unverbindlich</h3>
+        <p style="font-size: 0.85rem; color: var(--gray-light); line-height: 1.6;">Erstgespräch und Angebot sind immer kostenlos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <rect x="0"  y="8"  width="8" height="24" rx="2" fill="#2D6CDF"/>
+            <rect x="12" y="2"  width="8" height="30" rx="2" fill="#2D6CDF"/>
+            <rect x="24" y="14" width="8" height="18" rx="2" fill="#2D6CDF"/>
+          </svg>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Nordform</span>
+            <span class="nav-logo-sub">Studio</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Moderne Websites für österreichische Unternehmen. Drei Entwickler — eine Leidenschaft für Qualität.</p>
+      </div>
+      <div>
+        <p class="footer-col-label">Navigation</p>
+        <div class="footer-links">
+          <a href="index.html"      class="footer-link">Home</a>
+          <a href="ueber-uns.html"  class="footer-link">Über uns</a>
+          <a href="leistungen.html" class="footer-link">Angebote</a>
+          <a href="portfolio.html"  class="footer-link">Vorzeigeprojekte</a>
+          <a href="kontakt.html"    class="footer-link">Projekt anfragen</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-label">Angebote</p>
+        <div class="footer-links">
+          <a href="leistungen.html" class="footer-link">Individuelles Webdesign</a>
+          <a href="leistungen.html" class="footer-link">Kampagnenseiten</a>
+          <a href="leistungen.html" class="footer-link">Website-Überarbeitung</a>
+          <a href="leistungen.html" class="footer-link">KI-Lösungen</a>
+          <a href="leistungen.html" class="footer-link">Professionelles Fotoshooting</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-label">Kontakt</p>
+        <div class="footer-contact-item">
+          <span class="footer-contact-name">E-Mail</span>
+          <a href="mailto:nordformstudio@austria.at" class="footer-contact-val">nordformstudio@austria.at</a>
+        </div>
+        <a href="https://wa.me/436641811311" class="whatsapp-btn" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          WhatsApp schreiben
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Nordform Studio. Alle Rechte vorbehalten.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================ COOKIE -->
+<div class="cookie">
+  <p class="cookie-text">Diese Website verwendet Cookies, um die Nutzererfahrung zu verbessern. Mit der weiteren Nutzung stimmt ihr der Verwendung zu.</p>
+  <div class="cookie-actions">
+    <button class="cookie-ok">Akzeptieren</button>
+    <button class="cookie-no">Ablehnen</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
